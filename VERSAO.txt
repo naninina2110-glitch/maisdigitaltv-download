@@ -1,1 +1,1 @@
-versao=2026-12-03 build=12 commit=b20cff79de6e00dc1f568dae6efd68b0276476fa
+versao=2026-12-03 build=13 commit=1011a9bfbf25038fc3148b2481b1173dbda1656b
