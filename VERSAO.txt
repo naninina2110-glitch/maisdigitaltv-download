@@ -1,1 +1,1 @@
-versao=2026-12-04 build=28 versao_app=1.4 commit=6c33d964bad4ad405cf5184a185905e662d8def7
+versao=2026-12-04 build=30 versao_app=1.6 commit=8ccafbfcb1f779862a54f95dfd2f7918a828e913
